@@ -1,60 +1,90 @@
 # Hi, I'm Pratiksha Theodore 👋
 
-I build applied AI systems that turn messy real-world data into usable decision intelligence.
+I build applied AI systems that turn messy real-world data into useful, explainable decisions.
 
-Currently focused on:
-- Multi-agent AI systems
-- Machine learning for business decision-making
-- Computer vision and AR navigation
-- AI governance, risk, and responsible deployment
-- Full-stack AI product demos
-
-## Featured Projects
-
-### Busy Bees — Multi-Agent Sitter Churn Risk Intelligence
-An AI-powered churn risk analysis system that uses support conversation signals to identify sitters at risk of leaving the platform.
-
-**What it does**
-- Processes sitter support conversations
-- Extracts sentiment and behavioral churn signals
-- Uses agentic reasoning to classify churn risk
-- Produces explainable risk summaries for business teams
-
-**Tech**
-`Python` · `CrewAI` · `LLMs` · `Sentiment Analysis` · `HTML Dashboard` · `Business AI`
+My current work focuses on agentic AI, machine learning, computer vision, and AI systems that can be evaluated rather than simply trusted.
 
 ---
 
-### SunDevil AR Wayfinder
-A computer vision-based indoor navigation assistant for ASU buildings.
+## Featured Projects
 
-**What it does**
-- Helps users navigate indoor spaces
-- Uses visual context for wayfinding
-- Designed for campus-scale accessibility and navigation support
+### 🐝 Busy Bees — Multi-Agent Churn Risk Intelligence
 
-**Tech**
-`JavaScript` · `Computer Vision` · `AR` · `Web App`
+An evidence-grounded AI system that analyzes sitter-support conversations and identifies behavioral signals associated with churn risk.
+
+**What I built**
+- Multi-agent analysis pipeline using CrewAI
+- Deterministic preprocessing and PII anonymization
+- Sentiment and behavioral signal extraction
+- Structured churn-risk classification
+- Human-labelled evaluation workflow
+- Precision, recall, F1, accuracy, and confusion-matrix evaluation
+
+**Tech:** Python · CrewAI · Hugging Face · VADER · Pydantic · NLP
+
+[View Project](https://github.com/pratmegs/busy-bees)
+
+---
+
+### 📍 SunDevil AR Wayfinder
+
+A browser-based indoor navigation system designed for ASU buildings using visual localization, OCR, graph-based routing, and AR-style guidance.
+
+**What I built**
+- Camera-based room plaque detection
+- OCR-based room identification
+- Indoor waypoint mapping
+- Graph-based navigation logic
+- Mobile-first AR navigation interface
+
+**Tech:** React · JavaScript · OCR · Computer Vision · Graph Algorithms · Python
+
+[View Project](https://github.com/pratmegs/sundevil-ar-wayfinder)
+
+---
+
+## What I'm Interested In
+
+- Applied AI systems
+- Agentic AI and multi-agent workflows
+- AI evaluation and reliability
+- Computer vision
+- Machine learning for business decisions
+- Human-in-the-loop AI
+- Responsible AI deployment
 
 ---
 
 ## Technical Stack
 
-**AI / ML:** Python, Scikit-learn, PyTorch, TensorFlow, Hugging Face, LLMs  
-**Agentic AI:** CrewAI, LangChain, LangGraph, Ollama  
-**Backend:** FastAPI, Flask, REST APIs  
-**Data:** Pandas, NumPy  
-**Frontend:** HTML, CSS, JavaScript, React, Tailwind  
+**AI / ML**  
+Python · Scikit-learn · IBM Watson · Hugging Face · NLP · LLMs
 
-## Current Interests
+**Agentic AI**  
+CrewAI · LangChain · LangGraph · LlamaIndex 
 
-- Agentic AI for business workflows
-- Explainable AI decision systems
-- AI productization and governance
-- Computer vision for real-world navigation
-- Applied AI research with business impact
+**Backend / Engineering**  
+FastAPI · Flask · REST APIs · Pydantic
 
-## Contact
+**Frontend**  
+React · JavaScript · HTML · CSS
+
+**Data**  
+Pandas · NumPy
+
+---
+
+## Currently Building
+
+I'm expanding my portfolio around three areas:
+
+- AI evaluation and governance systems
+- Production-ready ML and AI applications
+- Decision intelligence systems that connect model predictions to business actions
+
+---
+
+## Connect
 
 - LinkedIn: https://www.linkedin.com/in/pratiksha-theodore/
 - Email: theodorepratiksha23@gmail.com
