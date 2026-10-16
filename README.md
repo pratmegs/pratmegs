@@ -7,6 +7,15 @@ My current work focuses on agentic AI, machine learning, computer vision, and AI
 ---
 
 ## Featured Projects
+### 🛡️ [AgentGate](https://github.com/pratmegs/AgentGate)
+
+AgentGate is an experimental supervisory gateway that evaluates AI-agent tool calls before execution. It combines trusted authority verification with Decision 2.0 model assessments to determine whether an action should be allowed, blocked, or held for human approval.
+
+The project includes scoped permission checks, immutable approval requests, replay protection, audit trails, simulated enterprise tools, and a Streamlit governance dashboard for reviewing decisions and execution history.
+
+**Built with:** Python, Pydantic, Streamlit, PyTorch, Transformers, and Decision 2.0
+
+> AgentGate is a research prototype using simulated identities and in-memory tools. It is not intended for production authorization or real financial workflows.
 
 ### 🐝 Busy Bees — Multi-Agent Churn Risk Intelligence
 
