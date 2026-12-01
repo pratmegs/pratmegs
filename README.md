@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.gif" width="1200" alt="Pratiksha Theodore — AI Engineer. A master agent turns into a text cursor and types the name, then delegates: worker agents write the title and the first line, the master finishes in italic — and making their decisions accountable — a router agent opens three pills (Agentic AI, ML &amp; DL, AI Governance), a design agent frames the page, and all agents return to orbit the master." />
+  <img src="assets/profile-header.svg" width="1200" alt="Pratiksha Theodore — AI Engineer" />
 </p>
 
 <p align="center">
