@@ -1,99 +1,72 @@
-# Hi, I'm Pratiksha Theodore 👋
+<p align="center">
+  <img src="assets/profile-header.gif" width="1200" alt="Pratiksha Theodore — AI Engineer. A master agent turns into a text cursor and types the name, then delegates: worker agents write the title and the first line, the master finishes in italic — and making their decisions accountable — a router agent opens three pills (Agentic AI, ML &amp; DL, AI Governance), a design agent frames the page, and all agents return to orbit the master." />
+</p>
 
-I build applied AI systems that turn messy real-world data into useful, explainable decisions.
+<p align="center">
+  <a href="https://www.linkedin.com/in/pratiksha-theodore/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:theodorepratiksha23@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/pratmegs?tab=repositories">Explore my work</a>
+</p>
 
-My current work focuses on agentic AI, machine learning, computer vision, and AI systems that can be evaluated rather than simply trusted.
+I'm **Pratiksha Theodore**, an **AI Engineer** building applied AI systems that turn messy real-world data into useful, explainable decisions.
 
----
+My work spans **machine learning, agentic AI, NLP, and computer vision**, with a particular interest in **AI governance, safety, evaluation, and reliability**. I care about what a system can do, how we measure its behavior, and how its decisions translate into business value.
 
-## Featured Projects
-### 🛡️ [AgentGate](https://github.com/pratmegs/AgentGate)
-
-AgentGate is an experimental supervisory gateway that evaluates AI-agent tool calls before execution. It combines trusted authority verification with Decision 2.0 model assessments to determine whether an action should be allowed, blocked, or held for human approval.
-
-The project includes scoped permission checks, immutable approval requests, replay protection, audit trails, simulated enterprise tools, and a Streamlit governance dashboard for reviewing decisions and execution history.
-
-**Built with:** Python, Pydantic, Streamlit, PyTorch, Transformers, and Decision 2.0
-
-> AgentGate is a research prototype using simulated identities and in-memory tools. It is not intended for production authorization or real financial workflows.
-
-### 🐝 Busy Bees — Multi-Agent Churn Risk Intelligence
-
-An evidence-grounded AI system that analyzes sitter-support conversations and identifies behavioral signals associated with churn risk.
-
-**What I built**
-- Multi-agent analysis pipeline using CrewAI
-- Deterministic preprocessing and PII anonymization
-- Sentiment and behavioral signal extraction
-- Structured churn-risk classification
-- Human-labelled evaluation workflow
-- Precision, recall, F1, accuracy, and confusion-matrix evaluation
-
-**Tech:** Python · CrewAI · Hugging Face · VADER · Pydantic · NLP
-
-[View Project](https://github.com/pratmegs/busy-bees)
+**Open to AI and ML engineering opportunities.**
 
 ---
 
-### 📍 SunDevil AR Wayfinder
+## Selected work
 
-A browser-based indoor navigation system designed for ASU buildings using visual localization, OCR, graph-based routing, and AR-style guidance.
+### [AgentGate](https://github.com/pratmegs/AgentGate)
+**Supervision for agent tool calls**
 
-**What I built**
-- Camera-based room plaque detection
-- OCR-based room identification
-- Indoor waypoint mapping
-- Graph-based navigation logic
-- Mobile-first AR navigation interface
+An experimental supervisory gateway that evaluates AI-agent tool calls before execution. It combines trusted authority verification with Decision 2.0 model assessments to allow, block, or hold an action for human approval.
 
-**Tech:** React · JavaScript · OCR · Computer Vision · Graph Algorithms · Python
+Scoped permissions, immutable approval requests, replay protection, audit trails, and a Streamlit dashboard make decisions and execution history inspectable.
 
-[View Project](https://github.com/pratmegs/sundevil-ar-wayfinder)
+`Python` · `Pydantic` · `Streamlit` · `PyTorch` · `Transformers` · `Decision 2.0`
 
----
+> Research prototype using simulated identities and in-memory tools; not intended for production authorization or real financial workflows.
 
-## What I'm Interested In
+### [Busy Bees](https://github.com/pratmegs/busy-bees)
+**Multi-agent churn risk intelligence**
 
-- Applied AI systems
-- Agentic AI and multi-agent workflows
-- AI evaluation and reliability
-- Computer vision
-- Machine learning for business decisions
-- Human-in-the-loop AI
-- Responsible AI deployment
+An evidence-grounded pipeline that analyzes sitter-support conversations to identify behavioral signals associated with churn risk. Combines deterministic preprocessing and PII anonymization with multi-agent analysis, sentiment extraction, and structured risk classification.
 
----
+Human-labelled evaluation measures precision, recall, F1, and accuracy, with confusion matrices to inspect errors.
 
-## Technical Stack
+`Python` · `CrewAI` · `Hugging Face` · `VADER` · `Pydantic` · `NLP`
 
-**AI / ML**  
-Python · Scikit-learn · IBM Watson · Hugging Face · NLP · LLMs
+### [SunDevil AR Wayfinder](https://github.com/pratmegs/sundevil-ar-wayfinder)
+**Visual localization meets indoor navigation**
 
-**Agentic AI**  
-CrewAI · LangChain · LangGraph · LlamaIndex 
+A mobile-first browser application for navigating ASU buildings. Connects camera-based room plaque detection and OCR with indoor waypoint mapping, graph-based routing, and AR-style guidance.
 
-**Backend / Engineering**  
-FastAPI · Flask · REST APIs · Pydantic
-
-**Frontend**  
-React · JavaScript · HTML · CSS
-
-**Data**  
-Pandas · NumPy
+`React` · `JavaScript` · `Python` · `OCR` · `Computer Vision` · `Graph Algorithms`
 
 ---
 
-## Currently Building
+## Tools I work with
 
-I'm expanding my portfolio around three areas:
+| Area | Technologies |
+| :--- | :--- |
+| AI & machine learning | Python · Scikit-learn · PyTorch · Hugging Face · NLP · LLMs · IBM Watson |
+| Agentic systems | CrewAI · LangChain · LangGraph · LlamaIndex |
+| Backend engineering | FastAPI · Flask · REST APIs · Pydantic |
+| Interfaces | React · JavaScript · HTML · CSS · Streamlit |
+| Data | Pandas · NumPy |
 
-- AI evaluation and governance systems
-- Production-ready ML and AI applications
-- Decision intelligence systems that connect model predictions to business actions
+## What I'm exploring
+
+- **Agentic systems** that coordinate tools and specialized agents.
+- **Evaluation and governance** that make model behavior inspectable and accountable.
+- **Applied ML and decision intelligence** that connect predictions to useful business actions.
 
 ---
 
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/pratiksha-theodore/
-- Email: theodorepratiksha23@gmail.com
+<p align="center">
+  <strong>Let's build AI we can evaluate, understand, and put to work.</strong><br /><br />
+  <a href="https://www.linkedin.com/in/pratiksha-theodore/">Connect on LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:theodorepratiksha23@gmail.com">Get in touch</a>
+</p>
