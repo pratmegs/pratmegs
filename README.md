@@ -5,26 +5,9 @@
 <p align="center">
   <img src="assets/constellation-grid.svg" width="1200" alt="Pratiksha Theodore's GitHub contribution activity" />
 </p>
+---
+<p align="center"><a href="https://www.linkedin.com/in/pratiksha-theodore/"><img src="assets/button-linkedin.svg" width="33.33%" alt="LinkedIn" /></a><a href="mailto:theodorepratiksha23@gmail.com"><img src="assets/button-email.svg" width="33.33%" alt="Email" /></a><a href="https://github.com/pratmegs?tab=repositories"><img src="assets/button-work.svg" width="33.33%" alt="Explore my work" /></a></p>
 
-<table width="100%">
-  <tr>
-    <td width="33%">
-      <a href="https://www.linkedin.com/in/pratiksha-theodore/">
-        <img src="assets/button-linkedin.svg" width="100%" alt="LinkedIn" />
-      </a>
-    </td>
-    <td width="33%">
-      <a href="mailto:theodorepratiksha23@gmail.com">
-        <img src="assets/button-email.svg" width="100%" alt="Email" />
-      </a>
-    </td>
-    <td width="33%">
-      <a href="https://github.com/pratmegs?tab=repositories">
-        <img src="assets/button-work.svg" width="100%" alt="Explore my work" />
-      </a>
-    </td>
-  </tr>
-</table>
 
 ---
 
