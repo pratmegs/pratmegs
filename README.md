@@ -5,33 +5,15 @@
 <p align="center">
   <img src="assets/constellation-grid.svg" width="1200" alt="Pratiksha Theodore's GitHub contribution activity" />
 </p>
----
+
 <p align="center"><a href="https://www.linkedin.com/in/pratiksha-theodore/"><img src="assets/button-linkedin.svg" width="33.33%" alt="LinkedIn" /></a><a href="mailto:theodorepratiksha23@gmail.com"><img src="assets/button-email.svg" width="33.33%" alt="Email" /></a><a href="https://github.com/pratmegs?tab=repositories"><img src="assets/button-work.svg" width="33.33%" alt="Explore my work" /></a></p>
 
 
----
-
 ## Selected work
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/pratmegs/AgentGate">
-        <img src="assets/project-agentgate.png" width="100%" alt="AgentGate: agent tool-call supervision, scoped authority checks, human approval and audit trails. Research prototype." />
-      </a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/pratmegs/busy-bees">
-        <img src="assets/project-busy-bees.png" width="100%" alt="Busy Bees: multi-agent churn-risk insights, five-agent CrewAI pipeline, and human-labelled evaluation. Proof of concept." />
-      </a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/pratmegs/sundevil-ar-wayfinder">
-        <img src="assets/project-wayfinder.png" width="100%" alt="SunDevil AR Wayfinder: indoor navigation with OCR room identification, graph routing, and AR-style overlays. MVP." />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/pratmegs/AgentGate"><img src="assets/project-agentgate.png" width="32.75%" alt="AgentGate — AI-agent tool-call supervision" /></a>&nbsp;<a href="https://github.com/pratmegs/busy-bees"><img src="assets/project-busy-bees.png" width="32.75%" alt="Busy Bees — multi-agent churn-risk intelligence" /></a>&nbsp;<a href="https://github.com/pratmegs/sundevil-ar-wayfinder"><img src="assets/project-wayfinder.png" width="32.75%" alt="SunDevil AR Wayfinder — OCR-based indoor navigation" /></a>
+</p>
 
 <details>
 <summary><strong>Explore project details</strong></summary>
