@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/constellation-grid.svg" width="1200" alt="Pratiksha Theodore's GitHub contribution activity" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/pratiksha-theodore/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:theodorepratiksha23@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/pratmegs?tab=repositories">Explore my work</a>
@@ -70,3 +74,4 @@ A mobile-first browser application for navigating ASU buildings. Connects camera
   <a href="https://www.linkedin.com/in/pratiksha-theodore/">Connect on LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:theodorepratiksha23@gmail.com">Get in touch</a>
 </p>
+
