@@ -6,17 +6,25 @@
   <img src="assets/constellation-grid.svg" width="1200" alt="Pratiksha Theodore's GitHub contribution activity" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pratiksha-theodore/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:theodorepratiksha23@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/pratmegs?tab=repositories">Explore my work</a>
-</p>
-
-I'm **Pratiksha Theodore**, an **AI Engineer** building applied AI systems that turn messy real-world data into useful, explainable decisions.
-
-My work spans **machine learning, agentic AI, NLP, and computer vision**, with a particular interest in **AI governance, safety, evaluation, and reliability**. I care about what a system can do, how we measure its behavior, and how its decisions translate into business value.
-
-**Open to AI and ML engineering opportunities.**
+<table width="100%">
+  <tr>
+    <td width="33%">
+      <a href="https://www.linkedin.com/in/pratiksha-theodore/">
+        <img src="assets/button-linkedin.svg" width="100%" alt="LinkedIn" />
+      </a>
+    </td>
+    <td width="33%">
+      <a href="mailto:theodorepratiksha23@gmail.com">
+        <img src="assets/button-email.svg" width="100%" alt="Email" />
+      </a>
+    </td>
+    <td width="33%">
+      <a href="https://github.com/pratmegs?tab=repositories">
+        <img src="assets/button-work.svg" width="100%" alt="Explore my work" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
