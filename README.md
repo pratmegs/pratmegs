@@ -22,6 +22,29 @@ My work spans **machine learning, agentic AI, NLP, and computer vision**, with a
 
 ## Selected work
 
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/pratmegs/AgentGate">
+        <img src="assets/project-agentgate.svg" width="100%" alt="AgentGate: agent tool-call supervision, scoped authority checks, human approval and audit trails. Research prototype." />
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/pratmegs/busy-bees">
+        <img src="assets/project-busy-bees.svg" width="100%" alt="Busy Bees: multi-agent churn-risk insights, five-agent CrewAI pipeline, and human-labelled evaluation. Proof of concept." />
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/pratmegs/sundevil-ar-wayfinder">
+        <img src="assets/project-wayfinder.svg" width="100%" alt="SunDevil AR Wayfinder: indoor navigation with OCR room identification, graph routing, and AR-style overlays. MVP." />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Explore project details</strong></summary>
+
 ### [AgentGate](https://github.com/pratmegs/AgentGate)
 **Supervision for agent tool calls**
 
@@ -48,6 +71,8 @@ Human-labelled evaluation measures precision, recall, F1, and accuracy, with con
 A mobile-first browser application for navigating ASU buildings. Connects camera-based room plaque detection and OCR with indoor waypoint mapping, graph-based routing, and AR-style guidance.
 
 `React` · `JavaScript` · `Python` · `OCR` · `Computer Vision` · `Graph Algorithms`
+
+</details>
 
 ---
 
